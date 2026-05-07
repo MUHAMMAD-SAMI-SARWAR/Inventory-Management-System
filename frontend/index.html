@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory OS | Pro Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+    <div class="dashboard-container">
+        <header>
+            <div class="brand">
+                <div class="logo-square"></div>
+                <h1>Inventory<span>OS</span></h1>
+            </div>
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-btn">
+                    <span class="icon">🌙</span>
+                    <span class="text">Dark Mode</span>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <aside class="glass-card form-container">
+                <div class="card-header">
+                    <h2>New Entry</h2>
+                    <p>Update your stock in real-time</p>
+                </div>
+                <form id="product-form">
+                    <div class="input-field">
+                        <label>Product Name</label>
+                        <input type="text" id="name" placeholder="e.g. Sony PS5" required>
+                    </div>
+                    <div class="input-field">
+                        <label>Price ($)</label>
+                        <input type="number" id="price" placeholder="999" required>
+                    </div>
+                    <button type="submit" id="submit-btn">Sync to Server</button>
+                </form>
+            </aside>
+
+            <section class="glass-card table-container">
+                <div class="card-header">
+                    <h2>Live Inventory</h2>
+                    <div class="status-pill">● System Live</div>
+                </div>
+                <div class="scroll-area">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Product</th>
+                                <th>Price</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="product-list">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div id="toast" class="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>
