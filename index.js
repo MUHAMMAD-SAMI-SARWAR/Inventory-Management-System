@@ -1,13 +1,13 @@
 const express = require('express');
-const cors = require('cors'); // Naya tool: Connection allow karne ke liye
+const cors = require('cors');
 const app = express();
 
-// Routes ko import kar rahay hain
+// TO import routes
 const productRoutes = require('./routes/productRoutes');
 
 // MIDDLEWARE
-app.use(cors()); // Ye line backend ka darwaza frontend ke liye khol degi
-app.use(express.json()); // JSON data samajhnay ke liye
+app.use(cors()); 
+app.use(express.json());
 
 // Root Route
 app.get('/', (req, res) => {
