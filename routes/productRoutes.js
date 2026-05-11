@@ -4,6 +4,6 @@ const productController = require('../controllers/productController');
 
 router.get('/', productController.getAllProducts);
 router.post('/', productController.addProduct);
-router.delete('/:id', productController.deleteProduct); // Ensure this has :id
+router.delete('/:id', productController.deleteProduct);
 
 module.exports = router;
