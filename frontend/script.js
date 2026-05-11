@@ -42,10 +42,10 @@ document.getElementById('product-form').onsubmit = async (e) => {
     const priceInput = document.getElementById('price').value;
     const price = Number(priceInput);
 
-    // 🛑 VALIDATION: Price check kar rahay hain
+    
     if (price <= 0) {
-        showToast("Yar price 0 se bari honi chahiye!");
-        return; // Function yahin ruk jayega, backend pe request nahi jayegi
+        showToast("Price must be greater than 0");
+        return; 
     }
 
     try {
