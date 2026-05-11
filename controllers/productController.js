@@ -1,4 +1,4 @@
-// Isay file ke sab se upar rakho aur check karo ke ye 'let' hai 'const' nahi
+
 let products = [
     { id: 1, name: "Processor", price: 500 },
     { id: 2, name: "RAM", price: 150 }
@@ -19,7 +19,7 @@ exports.addProduct = (req, res) => {
     res.status(201).json({ message: "Product added!", addedProduct: newProduct });
 };
 
-// DELETE Logic - Splice use kar rahay hain jo crash nahi hota
+// DELETE Logic
 exports.deleteProduct = (req, res) => {
     const { id } = req.params;
     const productId = parseInt(id);
@@ -28,11 +28,11 @@ exports.deleteProduct = (req, res) => {
     const index = products.findIndex(p => p.id === productId);
 
     if (index !== -1) {
-        products.splice(index, 1); // Array se item nikaal do
+        products.splice(index, 1); 
         console.log(`Successfully deleted ID: ${id}`);
         return res.status(200).json({ message: "Deleted!" });
     } else {
         console.log(`ID: ${id} not found!`);
-        return res.status(404).json({ message: "Product nahi mila!" });
+        return res.status(404).json({ message: "Product not found!" });
     }
 };
