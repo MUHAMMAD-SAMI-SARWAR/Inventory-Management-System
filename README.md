@@ -1,57 +1,62 @@
-📦 Inventory Management System | Full-Stack Node.js App
-A professional Inventory Management System built with a robust backend and a clean, responsive frontend. This project demonstrates the implementation of MVC (Model-View-Controller) architecture and RESTful API principles.
+# 📦 Inventory Management System | Full-Stack Node.js App
 
-🛠️ Tech Stack
-Backend: Node.js & Express.js
+A professional Inventory Management System built with a robust backend and a clean, responsive frontend. This project demonstrates RESTful API principles, with the backend organised into controllers and routes and a separate frontend folder.
 
-Frontend: HTML5, CSS3, JavaScript (Vanilla)
+## 🛠️ Tech Stack
 
-Architecture: Model-View-Controller (MVC)
+- **Backend:** Node.js & Express.js
+- **Frontend:** HTML5, CSS3, JavaScript (Vanilla)
+- **Structure:** `controllers/` and `routes/` on the backend, `frontend/` for the user interface, with `index.js` as the server entry point
+- **Environment:** Node Runtime Environment
 
-Environment: Node Runtime Environment
+## 📂 Folder Structure
 
-📂 Folder Structure & Architecture
 The project is organized into professional modules for better scalability:
 
-/controllers: Contains the core business logic and request handling.
+- `/controllers`: Contains the core business logic and request handling.
+- `/routes`: Defines the API endpoints for product management.
+- `/frontend`: Contains the user interface (HTML, CSS, and client-side JavaScript).
+- `index.js`: The main entry point of the server.
 
-/routes: Defines the API endpoints for product management.
+## ✨ Key Features
 
-/frontend: A clean user interface to interact with the system.
+- **Product Management:** Add, update, and delete products via RESTful APIs.
+- **Live Stock Status:** Dynamic badges indicating "In Stock", "Low Stock", or "Out of Stock".
+- **Search & Filter:** Real-time searching through the inventory list.
+- **Stats Dashboard:** Visual summary of total items, total value, and low-stock alerts.
+- **Responsive Design:** Optimized for both desktop and mobile views.
 
-index.js: The main entry point that initializes the Express server.
+## 🚀 Installation & Setup
 
-✨ Key Features
-Product Management: Efficiently add, view, and organize inventory data.
+1. Clone the repository:
 
-Clean Routing: Separated route logic for better code maintainability.
+   ```bash
+   git clone https://github.com/MUHAMMAD-SAMI-SARWAR/Inventory-Management-System.git
+   ```
 
-Responsive UI: Fully optimized for both desktop and mobile views.
+2. Navigate to the folder:
 
-Fast Performance: Lightweight backend with no unnecessary dependencies.
+   ```bash
+   cd Inventory-Management-System
+   ```
 
-🚀 How to Run Locally
-Clone the repository:
+3. Install dependencies:
 
-Bash
-git clone https://github.com/MUHAMMAD-SAMI-SARWAR/Inventory-OS.git
-Navigate to the project folder:
+   ```bash
+   npm install
+   ```
 
-Bash
-cd Inventory-OS
-Install dependencies:
+4. Start the server:
 
-Bash
-npm install
-Start the server:
+   ```bash
+   node index.js
+   ```
 
-Bash
-node index.js
-👤 Author
-Muhammad Sami Sarwar
+5. Open your browser and go to: `http://localhost:5000`
 
-GitHub: @MUHAMMAD-SAMI-SARWAR
+## 👨‍💻 Author
 
-LinkedIn: https://www.linkedin.com/in/sami-sarwar-185792336
+**Muhammad Sami Sarwar** — Full Stack Developer Intern @ Decode Labs
 
-Developed during my professional software development journey at Decode Labs.
+- GitHub: https://github.com/MUHAMMAD-SAMI-SARWAR
+- LinkedIn: https://www.linkedin.com/in/sami-sarwar-185792336
